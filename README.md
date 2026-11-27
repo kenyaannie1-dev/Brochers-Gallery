@@ -9,34 +9,37 @@ My role focused on planning multi-panel layouts, organizing detailed information
     <td align="center" width="33%">
       <img src="brochure edited cover -last edition.jpg" alt="Brochure 1" width="210" />
       <br />
-      <sub><b>[Title 1]</b> — [Caption]</sub>
+      <sub><b>[Brochure Cover Page]</b>-[#HIV Prevention]</sub>
     </td>
     <td align="center" width="33%">
       <img src="brochu5-Recovered final.jpg" alt="Brochure 2" width="210" />
       <br />
-      <sub><b>[Title 2]</b> — [Caption]</sub>
+      <sub><b>[Brochure Insights]</b>-[#HIV Prevention]</sub>
     </td>
     <td align="center" width="33%">
       <img src="Brochure-cover.png" alt="Brochure 3" width="210" />
       <br />
-      <sub><b>[Title 3]</b> — [Caption]</sub>
-    </td>
+      <sub><b>[Brochure Cover Page]</b>-[#Nutrition/Hygiene Support]</sub>
+
+     <a href="https://drive.google.com/file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing">Click Here</a>
+      
+  </td>
   </tr>
   <tr>
     <td align="center" width="33%">
       <img src="Brochure-impact.png" alt="Brochure 4" width="210" />
       <br />
-      <sub><b>[Title 4]</b> — [Caption]</sub>
+      <sub><b>[Impact1]</b>-[#Nutrition/Hygiene Support]</sub>
     </td>
     <td align="center" width="33%">
       <img src="Brochure-impact2.png" alt="Brochure 5" width="210" />
       <br />
-      <sub><b>[Title 5]</b> — [Caption]</sub>
+      <sub><b>[Impact2]</b>-[C#Nutrition/Hygiene Support]</sub>
     </td>
     <td align="center" width="33%">
       <img src="Brochure-impact3.png" alt="Brochure 6" width="210" />
       <br />
-      <sub><b>[Title 6]</b> — [Caption]</sub>
+      <sub><b>[Impact3]</b>-[#Nutrition/Hygiene Support]</sub>
     </td>
   </tr>
 </table>
