@@ -41,4 +41,5 @@ My role focused on planning multi-panel layouts, organizing detailed information
   </tr>
 </table>
 
-ACCESS FULL DOCUMENT <a href="[https://drive.google.com/file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing](https://drive.google.com/file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing)">Click Here</a>
+[ACCESS FULL DOCUMENT](https://drive.google.com/file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing)
+
