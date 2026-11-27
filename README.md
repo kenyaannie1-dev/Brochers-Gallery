@@ -19,11 +19,7 @@ My role focused on planning multi-panel layouts, organizing detailed information
     <td align="center" width="33%">
       <img src="Brochure-cover.png" alt="Brochure 3" width="210" />
       <br />
-      <sub><b>[Brochure Cover Page]</b>-[#Nutrition/Hygiene Support]</sub>
-
-    ACCESS FULL DOCUMENT ([Click Here](https://drive.google.com/
-    file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing))
-      
+      <sub><b>[Cover-Page]</b>-[#Nutrition/Hygiene Support]</sub>      
   </td>
   </tr>
   <tr>
@@ -44,3 +40,4 @@ My role focused on planning multi-panel layouts, organizing detailed information
     </td>
   </tr>
 </table>
+ACCESS FULL DOCUMENT https://drive.google.com/file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing)
