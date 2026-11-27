@@ -21,7 +21,8 @@ My role focused on planning multi-panel layouts, organizing detailed information
       <br />
       <sub><b>[Brochure Cover Page]</b>-[#Nutrition/Hygiene Support]</sub>
 
-     <a href="https://drive.google.com/file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing">Click Here</a>
+    ACCESS FULL DOCUMENT ([Click Here](https://drive.google.com/
+    file/d/1sdiOQDHJ1V25kJTlktPP3lDFODcUTTJE/view?usp=sharing))
       
   </td>
   </tr>
